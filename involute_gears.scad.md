@@ -1,6 +1,6 @@
 # Modules
 
-## gear
+## gear()
 
 ### Description
 Generates an involute spur gear centered at the origin lying on the XY plane.
