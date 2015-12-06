@@ -27,4 +27,3 @@ Generates an involute spur gear centered at the origin lying on the XY plane.
 1. Either the circular_pitch or diametral_pitch must be specified to generate a gear.
 2. In order for two gears to mesh properly they must have the same pitch and pressure angle.  Their centers must also be positioned such that their pitch circles are tangent.
 
-![](./images/gear.png)
