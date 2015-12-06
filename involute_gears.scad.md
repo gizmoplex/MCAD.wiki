@@ -3,7 +3,7 @@
 ## gear
 
 ### Description
-Generates an involute spur gear centered at the origin parallel lying on the XY plane.
+Generates an involute spur gear centered at the origin lying on the XY plane.
 
 ### Parameters
 * **number_of_teeth** - The number of teeth on the gear.  The default value is 15.
